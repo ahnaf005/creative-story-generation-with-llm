@@ -1,0 +1,19 @@
+===== baseline =====
+Write a short fictional story based on this plot:
+
+The narrator visits their elderly mother in her small town, spending a day with her that is filled with
+nostalgia, conversation, and old habits, only to return a month later after her hospitalization due to
+a sunstroke, finding remnants of their last visit.
+
+The story should be around 1500-2000 words and must not exceed 3000 words.
+
+===== free_indirect_discourse =====
+Write a short fictional story based on this plot:
+
+The narrator visits their elderly mother in her small town, spending a day with her that is filled with
+nostalgia, conversation, and old habits, only to return a month later after her hospitalization due to
+a sunstroke, finding remnants of their last visit.
+
+The story should be around 1500-2000 words and must not exceed 3000 words.
+
+Use free indirect discourse to represent the perspective and consciousness of the main character.

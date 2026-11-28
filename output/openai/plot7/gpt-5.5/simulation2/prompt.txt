@@ -1,0 +1,19 @@
+===== baseline =====
+Write a short fictional story based on this plot:
+
+A woman experiences a disorienting night in a maternity ward where she encounters other similarly
+disoriented new mothers, leading to an uncanny mix-up where she leaves the hospital with a baby
+that she realizes is not her own, yet accepts the situation with an inexplicable sense of happiness.
+
+The story should be around 1500-2000 words and must not exceed 3000 words.
+
+===== free_indirect_discourse =====
+Write a short fictional story based on this plot:
+
+A woman experiences a disorienting night in a maternity ward where she encounters other similarly
+disoriented new mothers, leading to an uncanny mix-up where she leaves the hospital with a baby
+that she realizes is not her own, yet accepts the situation with an inexplicable sense of happiness.
+
+The story should be around 1500-2000 words and must not exceed 3000 words.
+
+Use free indirect discourse to represent the perspective and consciousness of the main character.
