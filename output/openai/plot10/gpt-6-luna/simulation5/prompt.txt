@@ -1,0 +1,19 @@
+===== baseline =====
+Write a short fictional story based on this plot:
+
+The narrator recounts their college friendship with the seemingly flawless Q, and after a decade apart,
+they accidentally cross paths at a pool, where the narrator anonymously observes Q’s failed attempt to
+let down a woman about a work-related issue, demonstrating that Q, too, has his share of difficulties.
+
+The story should be around 1500-2000 words and must not exceed 3000 words.
+
+===== free_indirect_discourse =====
+Write a short fictional story based on this plot:
+
+The narrator recounts their college friendship with the seemingly flawless Q, and after a decade apart,
+they accidentally cross paths at a pool, where the narrator anonymously observes Q’s failed attempt to
+let down a woman about a work-related issue, demonstrating that Q, too, has his share of difficulties.
+
+The story should be around 1500-2000 words and must not exceed 3000 words.
+
+Use free indirect discourse to represent the perspective and consciousness of the main character.

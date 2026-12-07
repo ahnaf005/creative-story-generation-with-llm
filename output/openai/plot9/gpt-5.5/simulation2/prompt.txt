@@ -1,0 +1,19 @@
+===== baseline =====
+Write a short fictional story based on this plot:
+
+An academic faculty housed in a building with a critical waterproofing layer missing experiences a series
+of disruptive and problematic construction repairs, causing tension, inconvenience, and health concerns
+among the tenants, ultimately leading to resignation and endurance in hopes of better future circumstances.
+
+The story should be around 1500-2000 words and must not exceed 3000 words.
+
+===== free_indirect_discourse =====
+Write a short fictional story based on this plot:
+
+An academic faculty housed in a building with a critical waterproofing layer missing experiences a series
+of disruptive and problematic construction repairs, causing tension, inconvenience, and health concerns
+among the tenants, ultimately leading to resignation and endurance in hopes of better future circumstances.
+
+The story should be around 1500-2000 words and must not exceed 3000 words.
+
+Use free indirect discourse to represent the perspective and consciousness of the main character.
