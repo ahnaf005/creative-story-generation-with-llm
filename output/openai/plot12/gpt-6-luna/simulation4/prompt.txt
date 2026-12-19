@@ -1,0 +1,19 @@
+===== baseline =====
+Write a short fictional story based on this plot:
+
+A young teenager recounts her experiences of fitting into her father’s gay lifestyle, highlighted by a
+seven-day cruise with hundreds of gay men, where she experienced acceptance and connection, had her
+first genuine interaction with a boy, and shared a last dance with her terminally ill father.
+
+The story should be around 1500-2000 words and must not exceed 3000 words.
+
+===== free_indirect_discourse =====
+Write a short fictional story based on this plot:
+
+A young teenager recounts her experiences of fitting into her father’s gay lifestyle, highlighted by a
+seven-day cruise with hundreds of gay men, where she experienced acceptance and connection, had her
+first genuine interaction with a boy, and shared a last dance with her terminally ill father.
+
+The story should be around 1500-2000 words and must not exceed 3000 words.
+
+Use free indirect discourse to represent the perspective and consciousness of the main character.

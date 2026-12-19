@@ -1,0 +1,19 @@
+===== baseline =====
+Write a short fictional story based on this plot:
+
+A woman unexpectedly marries the son of a successful, ambitious woman named Miss Emily, finding both
+acceptance and critique from her mother-in-law as she navigates this new relationship and confronts the
+stark contrasts between her former life as a supermarket cashier and her new life as part of a well-off family.
+
+The story should be around 1500-2000 words and must not exceed 3000 words.
+
+===== free_indirect_discourse =====
+Write a short fictional story based on this plot:
+
+A woman unexpectedly marries the son of a successful, ambitious woman named Miss Emily, finding both
+acceptance and critique from her mother-in-law as she navigates this new relationship and confronts the
+stark contrasts between her former life as a supermarket cashier and her new life as part of a well-off family.
+
+The story should be around 1500-2000 words and must not exceed 3000 words.
+
+Use free indirect discourse to represent the perspective and consciousness of the main character.
